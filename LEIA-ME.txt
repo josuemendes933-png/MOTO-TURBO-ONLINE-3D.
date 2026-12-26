@@ -1,0 +1,6 @@
+MOTO TURBO 3D - VERSAO CELULAR 22
+Jogo web para Android e iPhone (navegador moderno com WebGL).
+Hospede a pasta em servidor HTTPS para abrir no celular.
+Teste na mesma rede: execute npm install e npm start no computador, e abra http://IP-DO-COMPUTADOR:3000 no celular (mesmo Wi-Fi).
+Botoes de toque: esquerda, freio, acelerar, direita. Modo horizontal recomendado.
+O jogo usa Three.js via internet. Multiplayer ainda demonstrativo. Nao e APK nem aplicativo de loja.

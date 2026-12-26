@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: moto-turbo-3d
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeployTrigger: commit
